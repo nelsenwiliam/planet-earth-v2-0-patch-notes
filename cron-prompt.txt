@@ -1,0 +1,1 @@
+Check open make.fun bounties for new entries, build and submit entries for new bounties that match the rules (pure stdlib, no entry fee), and report each submission.
