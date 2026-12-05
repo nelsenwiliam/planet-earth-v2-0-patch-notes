@@ -7,7 +7,7 @@ goes to /output/entry.txt.
 Pure standard library, deterministic, no network. Running the program
 twice produces byte-identical output.
 
-The entry line is 84 characters, one line, UTF-8, no trailing
+The entry line is 81 characters, one line, UTF-8, no trailing
 whitespace beyond the final newline the file write adds.
 """
 
